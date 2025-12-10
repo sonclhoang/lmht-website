@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+}
+
+.header {
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    width: 120px;
+    cursor: pointer;
+}
+
+.menu {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.container {
+    display: flex;
+    margin-top: 10px;
+}
+
+.left, .right {
+    width: 15%;
+    padding: 10px;
+    background: #eaeaea;
+    min-height: 500px;
+}
+
+.content {
+    width: 70%;
+    padding: 20px;
+    background: white;
+}
+
+img.champ {
+    width: 300px;
+    border-radius: 10px;
+}
+.ad {
+    width: 100%;
+    height: auto;
+    display: block;
+}
